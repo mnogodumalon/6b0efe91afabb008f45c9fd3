@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "pages": [
+    {
+      "slug": "startseite",
+      "component": "Startseite",
+      "title": "Aufführungen und freie Plätze",
+      "endpoints": [
+        {
+          "entity": "auffuehrungen",
+          "op": "list",
+          "fields": [
+            "titel",
+            "beginn",
+            "ort",
+            "anzahl_plaetze",
+            "status"
+          ],
+          "scope": "r.v_status != 'abgesagt'",
+          "scope_description": "zeigt alle Aufführungen, die nicht abgesagt sind",
+          "max_records": 200
+        },
+        {
+          "entity": "gebuchte_plaetze",
+          "op": "list",
+          "fields": [
+            "auffuehrung",
+            "reihe",
+            "sitznummer",
+            "status"
+          ],
+          "scope": "r.v_status == 'aktiv'",
+          "scope_description": "zeigt nur aktive gebuchte Plätze (ohne Namen oder Kontaktdaten der Besucher)",
+          "max_records": 500
+        }
+      ]
+    }
+  ],
+  "partial": true
+}
