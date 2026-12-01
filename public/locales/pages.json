@@ -1,0 +1,33 @@
+{
+  "pages": {
+    "en": {
+      "Abendkasse — Reservierung per Code finden": "Box office — find reservation by code",
+      "Alle Abende": "All performances",
+      "Alles bezahlt.": "All paid.",
+      "Ausverkauft": "Sold out",
+      "Bezahlt": "Paid",
+      "Bezahlt abhaken": "Mark as paid",
+      "Freie Plätze je Abend": "Available seats per performance",
+      "Heute keine Aufführung": "No performance today",
+      "Heute noch zu bezahlen": "Still to be paid today",
+      "Heute spielt „{0}“ — noch offen: {1}.": "Today's show: \"{0}\" — still outstanding: {1}.",
+      "Heute spielt „{0}“ — noch {1} Plätze frei, alles bezahlt.": "Today's show: \"{0}\" — {1} seats still available, all paid.",
+      "Keine Reservierung gefunden.": "No reservation found.",
+      "Keine anstehende Aufführung — pflege die Abende im Verein.": "No upcoming performance — manage performances in the club.",
+      "Neue Aufführung": "New performance",
+      "Noch keine Aufführung angelegt.": "No performance created yet.",
+      "Nächster Abend: {0}, {1}": "Next performance: {0}, {1}",
+      "Nächster Abend: „{0}“ am {1} — noch {2} Plätze frei.": "Next performance: \"{0}\" on {1} — {2} seats still available.",
+      "Prüfen & verfallen lassen": "Check & expire",
+      "Reservierung stornieren": "Cancel reservation",
+      "Reservierungscode oder Name eingeben …": "Enter reservation code or name …",
+      "Storniert": "Cancelled",
+      "Verfallen": "Expired",
+      "Zu kassieren": "To collect",
+      "haben 15 Minuten vor Beginn nicht bezahlt — die Plätze sind verfallen.": "did not pay 15 minutes before the start — the seats have expired.",
+      "{0} frei": "{0} available",
+      "✓ Bezahlt": "✓ Paid"
+    }
+  },
+  "v": 1
+}

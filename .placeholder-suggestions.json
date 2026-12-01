@@ -1,0 +1,29 @@
+{
+  "AuffuehrungenDialog.tsx": {
+    "titel": "z. B. Premiere Hamlet",
+    "beginn": "Wann beginnt der Abend?",
+    "ort": "z. B. Großes Haus",
+    "anzahl_plaetze": "z. B. 120",
+    "hinweise": "Besonderheiten zum Abend"
+  },
+  "ReservierungenDialog.tsx": {
+    "auffuehrung": "Welche Aufführung?",
+    "besucher_vorname": "z. B. Anna",
+    "besucher_nachname": "z. B. Müller",
+    "email": "z. B. anna@beispiel.de",
+    "anzahl_erwachsene": "z. B. 2",
+    "anzahl_ermaessigt": "z. B. 1",
+    "gesamtpreis": "z. B. 37",
+    "freunde": "Ein Name pro Zeile",
+    "reservierungscode": "z. B. RES-2026-001",
+    "bezahlt_am": "Wann wurde bezahlt?",
+    "bemerkung": "Besondere Wünsche oder Hinweise"
+  },
+  "GebuchtePlaetzeDialog.tsx": {
+    "reservierung": "Welche Reservierung?",
+    "auffuehrung": "Welche Aufführung?",
+    "reihe": "z. B. A",
+    "sitznummer": "z. B. 12",
+    "einzelpreis": "z. B. 14"
+  }
+}

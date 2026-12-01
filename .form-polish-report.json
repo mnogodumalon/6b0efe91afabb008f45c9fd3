@@ -1,0 +1,30 @@
+{
+  "entities": {
+    "Aufführungen": {
+      "placeholders_set": 5,
+      "defaults_keys": [
+        "status"
+      ],
+      "computed_keys": [],
+      "reason": "Keine Formel, da keine Datumspaare oder Preise über applookup vorhanden sind; Stammdaten einer Aufführung."
+    },
+    "Reservierungen": {
+      "placeholders_set": 11,
+      "defaults_keys": [
+        "anzahl_erwachsene",
+        "anzahl_ermaessigt",
+        "status"
+      ],
+      "computed_keys": [],
+      "reason": "Gesamtpreis ergibt sich aus Erwachsenen zu 14 Euro plus ermäßigten Karten zu 9 Euro; es gibt kein Datumspaar für eine Dauer."
+    },
+    "Gebuchte Plätze": {
+      "placeholders_set": 5,
+      "defaults_keys": [
+        "status"
+      ],
+      "computed_keys": [],
+      "reason": "Einzelpreis hängt von der Preiskategorie ab, das braucht eine Fallunterscheidung und ist per Formel nicht möglich, daher keine Formel."
+    }
+  }
+}
